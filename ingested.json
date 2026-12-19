@@ -1,0 +1,19 @@
+{
+  "settings": "nomic-embed-text|500|50|meta2",
+  "sources": {
+    "Solar.pdf": {
+      "hash": "c6b2143f75df5cadecf6940ac7d2a1fb861b2473",
+      "chunks": 21,
+      "doc_type": "reference",
+      "date": null,
+      "sql": null
+    },
+    "scada_block_concepts.pdf": {
+      "hash": "121b49e6a9c1a59bdc7444938877d0725b1eb761",
+      "chunks": 73,
+      "doc_type": "reference",
+      "date": null,
+      "sql": null
+    }
+  }
+}
